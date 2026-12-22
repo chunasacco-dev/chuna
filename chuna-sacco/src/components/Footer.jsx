@@ -181,7 +181,7 @@ const Footer = () => {
             © {new Date().getFullYear()} Chuna DT SACCO Ltd — ICT Department
           </p>
           <div style={{ display: "flex", gap: 24 }}>
-            <a href="https://www.chunasacco.co.ke/sites/default/files/2025-02/Privacy%20Policy%20for%20Chuna%20SACCO%20Mobile%20Banking%20App.pdf"
+            <a href="/privacy-policy"
               style={{ color: "rgba(255,255,255,0.45)", fontSize: 12, textDecoration: "none" }}
               onMouseEnter={e => e.currentTarget.style.color = "#4ade80"}
               onMouseLeave={e => e.currentTarget.style.color = "rgba(255,255,255,0.45)"}
