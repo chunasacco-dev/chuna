@@ -1035,22 +1035,7 @@ export default function PrivacyPolicy() {
 
               </div>
 
-              <p className="text-xs text-gray-500">
-                For official complaints concerning personal
-                data protection, you may also contact the
-                Office of the Data Protection Commissioner
-                through its official website.
-              </p>
-
-              <a
-                href="https://www.odpc.go.ke/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-green-700 font-semibold hover:text-green-900"
-              >
-                Office of the Data Protection Commissioner
-                <ExternalLink size={16} />
-              </a>
+        
             </Section>
 
             {/* FINAL MESSAGE */}
