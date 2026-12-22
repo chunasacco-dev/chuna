@@ -102,7 +102,7 @@ export default function PrivacyPolicy() {
             </h1>
 
             <p className="text-green-50 text-base md:text-lg leading-8 max-w-3xl mb-8">
-              At UoN–Chuna DT SACCO Ltd, we recognise the importance of
+              At Chuna DT SACCO Ltd, we recognise the importance of
               protecting your personal information. This notice explains
               how we collect, use, store, disclose and protect personal
               information when you interact with our SACCO, products,
@@ -220,7 +220,7 @@ export default function PrivacyPolicy() {
               icon={ShieldCheck}
             >
               <p>
-                UoN–Chuna DT SACCO Ltd (referred to in this notice as
+               Chuna DT SACCO Ltd (referred to in this notice as
                 "Chuna SACCO", "we", "us" or "our") respects your right
                 to privacy and is committed to protecting personal
                 information entrusted to us.
@@ -256,7 +256,7 @@ export default function PrivacyPolicy() {
               icon={Building2}
             >
               <p>
-                UoN–Chuna DT SACCO Ltd is a savings and credit
+                Chuna DT SACCO Ltd is a savings and credit
                 cooperative society serving its members through
                 savings, credit and related financial services.
               </p>
@@ -969,7 +969,7 @@ export default function PrivacyPolicy() {
 
                   <div>
                     <h3 className="font-bold text-gray-800 mb-1">
-                      UoN–Chuna DT SACCO Ltd
+                     Chuna DT SACCO Ltd
                     </h3>
                     <p className="text-gray-600 text-sm">
                       University of Nairobi, Main Campus, Kenya.
