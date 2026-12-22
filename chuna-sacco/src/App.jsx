@@ -30,6 +30,7 @@ import PaymentModesPage from './pages/PaymentModesPage'
 import NewsPage from './pages/Newspage'
 import NewsDetailPage from './pages/Newsdetailpage' 
 import GalleryPage from './pages/Gallerypage'
+import PrivacyPolicy from './pages/PrivacyPolicy'
 
 
 // Admin components
@@ -132,6 +133,7 @@ function App() {
               <Route path="/news" element={<NewsPage/>}/> 
               <Route path="/news/:id" element={<NewsDetailPage />} /> 
               <Route path="/gallery" element={<GalleryPage />} /> 
+              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
 
               {/* ============ ADMIN LOGIN (No Auth Required) ============ */}
               <Route path="/admin/login" element={<Login />} />
