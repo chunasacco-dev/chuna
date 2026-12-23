@@ -31,6 +31,7 @@ import NewsPage from './pages/Newspage'
 import NewsDetailPage from './pages/Newsdetailpage' 
 import GalleryPage from './pages/Gallerypage'
 import PrivacyPolicy from './pages/PrivacyPolicy'
+import TermsOfService from './pages/TermsOfService'
 
 
 // Admin components
@@ -134,6 +135,7 @@ function App() {
               <Route path="/news/:id" element={<NewsDetailPage />} /> 
               <Route path="/gallery" element={<GalleryPage />} /> 
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+              <Route path="/terms-of-service" element={<TermsOfService />} />
 
               {/* ============ ADMIN LOGIN (No Auth Required) ============ */}
               <Route path="/admin/login" element={<Login />} />
