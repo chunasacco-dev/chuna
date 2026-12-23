@@ -186,7 +186,7 @@ const Footer = () => {
               onMouseEnter={e => e.currentTarget.style.color = "#4ade80"}
               onMouseLeave={e => e.currentTarget.style.color = "rgba(255,255,255,0.45)"}
             >Privacy Policy</a>
-            <a href="#"
+            <a href="/terms-of-service"
               style={{ color: "rgba(255,255,255,0.45)", fontSize: 12, textDecoration: "none" }}
               onMouseEnter={e => e.currentTarget.style.color = "#4ade80"}
               onMouseLeave={e => e.currentTarget.style.color = "rgba(255,255,255,0.45)"}
