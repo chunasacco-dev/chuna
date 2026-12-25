@@ -91,7 +91,7 @@ export default function PrivacyPolicy() {
 
             <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm font-semibold mb-7">
               <ShieldCheck size={17} />
-              DATA PROTECTION AND PRIVACY
+              DATA PROTECTION AND PRIVACY.
             </div>
 
             <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
